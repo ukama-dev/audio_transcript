@@ -1,0 +1,7 @@
+[project]
+name = "audio-transcript"
+version = "0.1.0"
+description = "Transcribe audio files with timestamps using Whisper large model via whisper-cpp"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
